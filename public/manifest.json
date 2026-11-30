@@ -1,0 +1,17 @@
+{
+  "name": "Nexus Event QR Attendance",
+  "short_name": "Nexus QR",
+  "description": "Event logistics, QR ticketing, and attendance management platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#001220",
+  "theme_color": "#001220",
+  "icons": [
+    {
+      "src": "/nexus-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
