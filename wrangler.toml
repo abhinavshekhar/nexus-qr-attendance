@@ -1,4 +1,4 @@
-name = "nexus-qr-attendance"
+name = "nexus-vitc-attendance"
 compatibility_date = "2024-11-18"
 pages_build_output_dir = "dist"
 
@@ -8,7 +8,7 @@ pages_build_output_dir = "dist"
 [[d1_databases]]
 binding = "DB"
 database_name = "nexus-attendance-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "a801adeb-7531-43e2-af49-6d82135ab98c"
 migrations_dir = "migrations"
 
 [vars]
