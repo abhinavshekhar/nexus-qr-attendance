@@ -1,0 +1,19 @@
+# Copy this file to .dev.vars for local `npm run cf:dev` testing.
+# In Cloudflare Pages Dashboard -> Settings -> Environment Variables, add these as Encrypted Secrets.
+
+JWT_SECRET="replace-with-a-long-random-64-char-secret"
+GOOGLE_CLIENT_ID="your-google-oauth-client-id.apps.googleusercontent.com"
+BOOTSTRAP_ADMIN_EMAILS="you@gmail.com,lead@nexusclub.edu"
+
+# Feature Flags
+ENABLE_STUDENT_DASHBOARD="true"
+ENABLE_DEV_LOGIN="true"
+
+# Google Apps Script Email Relay (Zero-Cost Gmail Inline CID QR Sender)
+GAS_EMAIL_WEBHOOK_URL="https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec"
+GAS_WEBHOOK_SECRET="replace-with-shared-secret-matching-EmailRelay-gs"
+
+# Browser VAPID Web Push Keys (Generate via: npm run vapid:gen)
+VAPID_PUBLIC_KEY=""
+VAPID_PRIVATE_KEY=""
+VAPID_SUBJECT="mailto:admin@nexusclub.edu"
